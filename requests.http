@@ -1,0 +1,44 @@
+### Get all products
+GET http://localhost:3000/products
+
+### Get all products (Filtered by name)
+GET http://localhost:3000/products?name=Keyboard
+
+### Get all products (Sorted by price)
+GET http://localhost:3000/products?sort=price
+
+### Add a product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+
+"name": "Keyboard",
+
+"price": 49.99,
+
+"quantity": 1
+
+} 
+
+### Add an invalid product (Testing 400 Bad Request)
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "Ghost Mouse"
+}
+
+### Get a single product by ID (Replace the ID below with one generated from the POST request)
+GET http://localhost:3000/products/1684321000000
+
+### Update a product by ID
+PATCH http://localhost:3000/products/1684321000000
+Content-Type: application/json
+
+{
+  "price": 79.99
+}
+
+### Delete a product by ID
+DELETE http://localhost:3000/products/1684321000000

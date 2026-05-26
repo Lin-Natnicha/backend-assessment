@@ -8,4 +8,9 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "express
+    "express": "^4.22.2"
+  },
+  "author": "Natnicha Taweerujirot",
+  "license": "ISC",
+  "type": "commonjs"
+}
